@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AP Extractor · PS-1</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <path d="m9 15 2 2 4-4"/>
+          </svg>
+        </div>
+        <span class="brand-name">AP Invoice Extractor</span>
+      </div>
+
+      <nav class="nav-tabs" role="tablist">
+        <button class="nav-tab active" data-tab="workbench" type="button">Workbench</button>
+        <button class="nav-tab" data-tab="dashboard" type="button">
+          <span>Runs</span>
+          <span id="nav-run-count" class="nav-pill">0</span>
+        </button>
+        <button class="nav-tab" data-tab="ledger" type="button">Ledger</button>
+        <button class="nav-tab" data-tab="policy" type="button">Policy</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div id="health-badges" class="health-badges"></div>
+        <button id="btn-reset-ledger" class="btn-pill" type="button" title="Reset demo ledger and run history">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+          <span>Reset</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-shell">
+    <!-- WORKBENCH -->
+    <section id="view-workbench" class="tab-view active">
+      <div class="intake-bar">
+        <div class="drop-pill" id="dropzone">
+          <span class="drop-label">Drop PDF / Image</span>
+          <label class="ai-check">
+            <input type="checkbox" id="chk-use-llm" checked />
+            <span>AI</span>
+          </label>
+          <label class="btn-indigo">
+            <input type="file" id="file-input" accept=".pdf,.png,.jpg,.jpeg,.heic,.heif,.webp" hidden />
+            <span>Upload</span>
+          </label>
+        </div>
+        <div id="sample-chips" class="sample-strip"></div>
+      </div>
+
+      <!-- Compact Live 6-Stage Execution Bar -->
+      <section id="live-pipeline-card" class="pipeline-bar hidden">
+        <div class="pipeline-row">
+          <div class="pipeline-status">
+            <span id="pipeline-status-dot" class="pulse-dot"></span>
+            <span id="pipeline-run-title" class="pipeline-title">Running...</span>
+            <span id="pipeline-elapsed" class="mono-pill">0 ms</span>
+          </div>
+          <div id="stages-rail" class="stages-inline"></div>
+          <button id="btn-toggle-logs" class="btn-link" type="button">Logs</button>
+        </div>
+        <div id="stage-logs-panel" class="stage-logs-panel hidden"></div>
+      </section>
+
+      <!-- Exact Tender-Extraction Split Viewer & Extracted Fields Studio -->
+      <section id="inspector-section">
+        <div class="empty-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <span>Select a sample above or drop an invoice PDF</span>
+        </div>
+      </section>
+    </section>
+
+    <!-- RUNS DASHBOARD -->
+    <section id="view-dashboard" class="tab-view">
+      <div id="kpi-strip" class="kpi-strip"></div>
+      <div class="panel-card">
+        <div class="panel-head">
+          <span class="panel-title">Run History</span>
+          <div class="filter-group" id="dashboard-filters">
+            <button class="filter-pill active" data-filter="ALL" type="button">All</button>
+            <button class="filter-pill" data-filter="APPROVED" type="button">Approved</button>
+            <button class="filter-pill" data-filter="REVIEW" type="button">Review / Hold</button>
+            <button class="filter-pill" data-filter="REJECTED" type="button">Rejected</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Invoice</th>
+                <th>Vendor</th>
+                <th>PO</th>
+                <th class="num">Total</th>
+                <th class="num">Variance</th>
+                <th>Decision</th>
+                <th>Confidence</th>
+                <th class="num">ms</th>
+              </tr>
+            </thead>
+            <tbody id="runs-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCUREMENT LEDGER -->
+    <section id="view-ledger" class="tab-view">
+      <div class="ledger-grid">
+        <div class="panel-card">
+          <div class="panel-head"><span class="panel-title">Purchase Orders</span></div>
+          <div id="po-ledger-list" class="po-ledger-list"></div>
+        </div>
+        <div class="ledger-side">
+          <div class="panel-card">
+            <div class="panel-head"><span class="panel-title">Vendors</span></div>
+            <div class="table-wrap">
+              <table class="data-table compact">
+                <thead><tr><th>ID</th><th>Name</th><th>EIN</th><th>Status</th></tr></thead>
+                <tbody id="vendors-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="panel-card">
+            <div class="panel-head"><span class="panel-title">Settled Invoices</span></div>
+            <div class="table-wrap">
+              <table class="data-table compact">
+                <thead><tr><th>Invoice</th><th>PO</th><th class="num">Total</th><th>Status</th></tr></thead>
+                <tbody id="settled-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POLICY -->
+    <section id="view-policy" class="tab-view">
+      <div class="policy-grid">
+        <div class="panel-card">
+          <div class="panel-head"><span class="panel-title">AP Tolerance Policy</span></div>
+          <form id="policy-form" class="policy-form">
+            <div class="form-grid-2">
+              <div class="form-row">
+                <label for="pol-auto-pct">Auto Variance %</label>
+                <input id="pol-auto-pct" type="number" step="0.1" min="0" max="20" />
+              </div>
+              <div class="form-row">
+                <label for="pol-auto-abs">Auto Cap ($)</label>
+                <input id="pol-auto-abs" type="number" step="10" min="0" max="10000" />
+              </div>
+              <div class="form-row">
+                <label for="pol-esc-pct">Reject Above %</label>
+                <input id="pol-esc-pct" type="number" step="0.5" min="0" max="50" />
+              </div>
+              <div class="form-row">
+                <label for="pol-esc-abs">Reject Above ($)</label>
+                <input id="pol-esc-abs" type="number" step="50" min="0" max="50000" />
+              </div>
+              <div class="form-row">
+                <label for="pol-ocr-min">Min OCR Conf</label>
+                <input id="pol-ocr-min" type="number" step="0.02" min="0.4" max="0.99" />
+              </div>
+            </div>
+            <label class="checkbox-label">
+              <input id="pol-allow-implied" type="checkbox" />
+              <span>Auto-approve implied PO matches</span>
+            </label>
+            <label class="checkbox-label">
+              <input id="pol-allow-bundled" type="checkbox" />
+              <span>Auto-approve bundled lines</span>
+            </label>
+            <div class="form-actions">
+              <button class="btn-indigo" type="submit">Save</button>
+              <span id="policy-save-msg" class="save-msg"></span>
+            </div>
+          </form>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-head"><span class="panel-title">6-Stage Pipeline</span></div>
+          <div class="arch-list">
+            <div class="arch-item"><span class="arch-idx">1</span><span>PDFKit + Tesseract TSV OCR + SHA-256 cache</span></div>
+            <div class="arch-item"><span class="arch-idx">2</span><span>Doc kind &amp; billing zone classification</span></div>
+            <div class="arch-item"><span class="arch-idx">3</span><span>Deterministic keys, tax mode &amp; math audit</span></div>
+            <div class="arch-item"><span class="arch-idx">4</span><span>Gemini Flash + strict quote/number grounding gate</span></div>
+            <div class="arch-item"><span class="arch-idx">5</span><span>Duplicate, vendor, split-PO &amp; line reconciliation</span></div>
+            <div class="arch-item"><span class="arch-idx">6</span><span>Confidence grade, decision &amp; ERP/email output</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

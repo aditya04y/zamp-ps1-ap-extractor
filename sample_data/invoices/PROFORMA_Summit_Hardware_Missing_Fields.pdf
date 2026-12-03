@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+7 0 obj
+<< /Length 2305 >>
+stream
+0.760 0.340 0.080 rg 0.00 784.00 612.00 8.00 re f
+BT /F2 16.0 Tf 0.060 0.090 0.160 rg 1 0 0 1 44.00 742.00 Tm (Summit Precision Hardware Co.) Tj ET
+BT /F1 9.5 Tf 0.350 0.400 0.480 rg 1 0 0 1 44.00 725.00 Tm (710 Industrial Way, San Jose, CA 95112) Tj ET
+BT /F1 9.5 Tf 0.350 0.400 0.480 rg 1 0 0 1 44.00 710.00 Tm (EIN: 36-4190224) Tj ET
+BT /F2 18.0 Tf 0.760 0.340 0.080 rg 1 0 0 1 410.00 742.00 Tm (PROFORMA DRAFT) Tj ET
+BT /F2 9.5 Tf 0.070 0.090 0.140 rg 1 0 0 1 365.00 718.00 Tm (Invoice Number: TBD) Tj ET
+BT /F2 9.5 Tf 0.070 0.090 0.140 rg 1 0 0 1 365.00 703.00 Tm (Invoice Date: Pending) Tj ET
+BT /F2 9.5 Tf 0.070 0.090 0.140 rg 1 0 0 1 365.00 688.00 Tm (PO Number: PO-2026-0477) Tj ET
+BT /F1 9.5 Tf 0.070 0.090 0.140 rg 1 0 0 1 365.00 673.00 Tm (Project Ref: PRJ-LAB-HW) Tj ET
+1.00 w 0.860 0.880 0.920 RG 44.00 652.00 m 568.00 652.00 l S
+BT /F2 8.5 Tf 0.450 0.500 0.580 rg 1 0 0 1 44.00 630.00 Tm (BILL TO:) Tj ET
+BT /F2 10.0 Tf 0.070 0.090 0.140 rg 1 0 0 1 44.00 615.00 Tm (Zamp Enterprise Operations Inc. \(AP Department\)) Tj ET
+BT /F1 9.0 Tf 0.350 0.400 0.480 rg 1 0 0 1 44.00 600.00 Tm (548 Market Street, Suite 41200, San Francisco, CA 94104) Tj ET
+BT /F1 9.0 Tf 0.350 0.400 0.480 rg 1 0 0 1 44.00 586.00 Tm (ap-invoices@zamp-ops.example.com) Tj ET
+0.990 0.960 0.930 rg 44.00 534.00 524.00 24.00 re f
+0.75 w 0.920 0.850 0.780 RG 44.00 534.00 524.00 24.00 re S
+BT /F2 9.5 Tf 0.070 0.090 0.140 rg 1 0 0 1 54.00 542.00 Tm (Description                                       Qty      Unit Price      Line Total) Tj ET
+BT /F3 9.2 Tf 0.070 0.090 0.140 rg 1 0 0 1 54.00 512.00 Tm (1. Rackmount Test Oscilloscope Rig                   2     $3,200.00     $6,400.00) Tj ET
+BT /F3 9.2 Tf 0.070 0.090 0.140 rg 1 0 0 1 54.00 486.00 Tm (2. Precision Calibration Probe Kit                   6       $300.00     $1,800.00) Tj ET
+0.75 w 0.920 0.860 0.800 RG 44.00 447.00 m 568.00 447.00 l S
+BT /F1 10.5 Tf 0.070 0.090 0.140 rg 1 0 0 1 350.00 414.00 Tm (Equipment Subtotal: $8,200.00) Tj ET
+BT /F2 10.0 Tf 0.680 0.240 0.050 rg 1 0 0 1 120.00 380.00 Tm (Amount Due: Please remit $8,856.00 or $8,200.00 if tax-exempt certificate is attached) Tj ET
+BT /F1 9.0 Tf 0.420 0.450 0.500 rg 1 0 0 1 44.00 312.00 Tm (Draft Statement Reference: TBD ? Formal tax invoice number and issue date to follow upon shipment.) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000261 00000 n 
+0000000331 00000 n 
+0000000406 00000 n 
+0000000474 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2831
+%%EOF

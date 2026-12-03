@@ -1,0 +1,63 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+7 0 obj
+<< /Length 2199 >>
+stream
+0.450 0.250 0.650 rg 0.00 784.00 612.00 8.00 re f
+BT /F2 16.0 Tf 0.060 0.090 0.160 rg 1 0 0 1 44.00 742.00 Tm (Northstar Logistics & Freight LLC) Tj ET
+BT /F1 9.5 Tf 0.350 0.400 0.480 rg 1 0 0 1 44.00 725.00 Tm (890 Distribution Pkwy, Dallas, TX 75212) Tj ET
+BT /F1 9.5 Tf 0.350 0.400 0.480 rg 1 0 0 1 44.00 710.00 Tm (EIN: 52-7741908) Tj ET
+BT /F2 18.0 Tf 0.450 0.250 0.650 rg 1 0 0 1 410.00 742.00 Tm (TAX INVOICE) Tj ET
+BT /F2 9.5 Tf 0.070 0.090 0.140 rg 1 0 0 1 365.00 718.00 Tm (Invoice Number: INV-NF-8801) Tj ET
+BT /F2 9.5 Tf 0.070 0.090 0.140 rg 1 0 0 1 365.00 703.00 Tm (Invoice Date: 2026-10-18) Tj ET
+BT /F1 9.5 Tf 0.070 0.090 0.140 rg 1 0 0 1 365.00 688.00 Tm (Due Date: 2026-11-02) Tj ET
+BT /F2 9.5 Tf 0.070 0.090 0.140 rg 1 0 0 1 365.00 673.00 Tm (PO Number: PO-2026-0389) Tj ET
+1.00 w 0.860 0.880 0.920 RG 44.00 652.00 m 568.00 652.00 l S
+BT /F2 8.5 Tf 0.450 0.500 0.580 rg 1 0 0 1 44.00 630.00 Tm (BILL TO:) Tj ET
+BT /F2 10.0 Tf 0.070 0.090 0.140 rg 1 0 0 1 44.00 615.00 Tm (Zamp Enterprise Operations Inc. \(AP Department\)) Tj ET
+BT /F1 9.0 Tf 0.350 0.400 0.480 rg 1 0 0 1 44.00 600.00 Tm (548 Market Street, Suite 41200, San Francisco, CA 94104) Tj ET
+BT /F1 9.0 Tf 0.350 0.400 0.480 rg 1 0 0 1 44.00 586.00 Tm (ap-invoices@zamp-ops.example.com) Tj ET
+0.950 0.950 0.980 rg 44.00 534.00 524.00 24.00 re f
+0.75 w 0.860 0.860 0.920 RG 44.00 534.00 524.00 24.00 re S
+BT /F2 9.5 Tf 0.070 0.090 0.140 rg 1 0 0 1 54.00 542.00 Tm (Description                                       Qty      Unit Price      Line Total) Tj ET
+BT /F3 8.8 Tf 0.070 0.090 0.140 rg 1 0 0 1 54.00 512.00 Tm (1. Dedicated Linehaul Freight Phase 1 \(Dallas to Reno\)   1    $14,000.00    $14,000.00) Tj ET
+BT /F1 10.5 Tf 0.070 0.090 0.140 rg 1 0 0 1 360.00 412.00 Tm (Subtotal: $14,000.00) Tj ET
+BT /F1 10.5 Tf 0.070 0.090 0.140 rg 1 0 0 1 360.00 392.00 Tm (Tax \(0.0% Exempt\): $0.00) Tj ET
+0.950 0.950 0.980 rg 348.00 346.00 220.00 30.00 re f
+0.75 w 0.450 0.250 0.650 RG 348.00 346.00 220.00 30.00 re S
+BT /F2 11.5 Tf 0.070 0.090 0.140 rg 1 0 0 1 360.00 357.00 Tm (Total Due: $14,000.00) Tj ET
+BT /F1 9.0 Tf 0.350 0.400 0.480 rg 1 0 0 1 44.00 292.00 Tm (Project Ref: PRJ-DC-WEST | Remit to ACH Ending 9034) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000261 00000 n 
+0000000331 00000 n 
+0000000406 00000 n 
+0000000474 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2725
+%%EOF

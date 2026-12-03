@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.db
+.DS_Store
+data/
+.env
+.streamlit/secrets.toml
+bin/pdf_helper
+sample_data/*.HEIC
+sample_data/*.heic
+sample_data/*.jpg
+sample_data/*.JPG

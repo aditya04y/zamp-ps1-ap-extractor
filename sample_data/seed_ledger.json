@@ -1,0 +1,188 @@
+{
+  "policy_config": {
+    "auto_approve_max_pct": 2.0,
+    "auto_approve_max_abs_usd": 500.0,
+    "escalate_max_pct": 5.0,
+    "escalate_max_abs_usd": 2500.0,
+    "tax_rounding_tolerance_usd": 5.0,
+    "min_ocr_confidence_auto": 0.78,
+    "allow_implied_po_auto_approve": false,
+    "allow_bundled_lines_auto_approve": false,
+    "fuzzy_duplicate_window_days": 7
+  },
+  "vendors": [
+    {
+      "vendor_id": "VEND-101",
+      "legal_name": "Apex Cloud Infrastructure Inc.",
+      "aliases": ["Apex Cloud", "Apex Cloud Inc", "Apex Cloud Infrastructure"],
+      "tax_id": "84-2910442",
+      "status": "ACTIVE",
+      "payment_terms": "Net 30",
+      "bank_last4": "4821",
+      "country": "US"
+    },
+    {
+      "vendor_id": "VEND-102",
+      "legal_name": "Northstar Logistics & Freight LLC",
+      "aliases": ["Northstar Freight", "Northstar Logistics", "Northstar Freight LLC"],
+      "tax_id": "52-7741908",
+      "status": "ACTIVE",
+      "payment_terms": "Net 15",
+      "bank_last4": "9034",
+      "country": "US"
+    },
+    {
+      "vendor_id": "VEND-103",
+      "legal_name": "Vanguard CyberSec Partners",
+      "aliases": ["Vanguard CyberSec", "Vanguard Security", "Vanguard Partners"],
+      "tax_id": "91-3308415",
+      "status": "ACTIVE",
+      "payment_terms": "Net 30",
+      "bank_last4": "1176",
+      "country": "US"
+    },
+    {
+      "vendor_id": "VEND-104",
+      "legal_name": "Summit Precision Hardware Co.",
+      "aliases": ["Summit Precision", "Summit Hardware", "Summit Precision Hardware"],
+      "tax_id": "36-4190224",
+      "status": "ACTIVE",
+      "payment_terms": "Net 30",
+      "bank_last4": "6650",
+      "country": "US"
+    },
+    {
+      "vendor_id": "VEND-105",
+      "legal_name": "Meridian Facilities Group",
+      "aliases": ["Meridian Facilities", "Meridian Group"],
+      "tax_id": "74-8820193",
+      "status": "ACTIVE",
+      "payment_terms": "Net 30",
+      "bank_last4": "3319",
+      "country": "US"
+    },
+    {
+      "vendor_id": "VEND-106",
+      "legal_name": "ShadowCore Consulting LLC",
+      "aliases": ["ShadowCore", "ShadowCore Consulting"],
+      "tax_id": "47-1092831",
+      "status": "SUSPENDED",
+      "payment_terms": "Net 45",
+      "bank_last4": "0042",
+      "country": "US"
+    }
+  ],
+  "purchase_orders": [
+    {
+      "po_number": "PO-2026-0412",
+      "vendor_id": "VEND-101",
+      "project_code": "PRJ-INFRA-GPU",
+      "cost_center": "CC-ENG-400",
+      "currency": "USD",
+      "subtotal": 18500.00,
+      "tax_rate": 8.0,
+      "tax_amount": 1480.00,
+      "total_amount": 19980.00,
+      "tax_mode": "EXCLUSIVE",
+      "status": "OPEN",
+      "notes": "Q4 ML training compute & database infrastructure expansion",
+      "created_at": "2026-11-02",
+      "lines": [
+        {"line_no": 1, "sku": "CLD-GPU-A100", "description": "GPU Compute Cluster (A100 Node Reservation)", "qty": 10, "unit_price": 1200.00, "line_total": 12000.00},
+        {"line_no": 2, "sku": "CLD-PG-HA", "description": "Managed PostgreSQL HA Cluster", "qty": 2, "unit_price": 2250.00, "line_total": 4500.00},
+        {"line_no": 3, "sku": "CLD-S3-25T", "description": "S3 Object Storage & Egress Tier (25 TB)", "qty": 1, "unit_price": 2000.00, "line_total": 2000.00}
+      ]
+    },
+    {
+      "po_number": "PO-2026-0389",
+      "vendor_id": "VEND-102",
+      "project_code": "PRJ-DC-WEST",
+      "cost_center": "CC-OPS-210",
+      "currency": "USD",
+      "subtotal": 24000.00,
+      "tax_rate": 0.0,
+      "tax_amount": 0.00,
+      "total_amount": 24000.00,
+      "tax_mode": "EXEMPT_FREIGHT",
+      "status": "PARTIALLY_INVOICED",
+      "notes": "Two-phase interstate server rack freight contract; split billing authorized",
+      "created_at": "2026-10-05",
+      "lines": [
+        {"line_no": 1, "sku": "FRT-PH1-DAL", "description": "Dedicated Linehaul Freight Phase 1 (Dallas to Reno)", "qty": 1, "unit_price": 14000.00, "line_total": 14000.00},
+        {"line_no": 2, "sku": "FRT-PH2-RNO", "description": "Dedicated Linehaul Freight Phase 2 (Reno Rack Delivery)", "qty": 1, "unit_price": 10000.00, "line_total": 10000.00}
+      ]
+    },
+    {
+      "po_number": "PO-2026-0501",
+      "vendor_id": "VEND-103",
+      "project_code": "PRJ-SEC-Q4",
+      "cost_center": "CC-SEC-105",
+      "currency": "USD",
+      "subtotal": 12500.00,
+      "tax_rate": 10.0,
+      "tax_amount": 1250.00,
+      "total_amount": 13750.00,
+      "tax_mode": "EXCLUSIVE",
+      "status": "OPEN",
+      "notes": "Q4 SOC2 & Zero-Trust security readiness engagement",
+      "created_at": "2026-11-08",
+      "lines": [
+        {"line_no": 1, "sku": "SEC-ZTA-01", "description": "Zero-Trust Architecture Security Audit", "qty": 1, "unit_price": 6000.00, "line_total": 6000.00},
+        {"line_no": 2, "sku": "SEC-PEN-02", "description": "External Penetration Testing & Red Team", "qty": 1, "unit_price": 4500.00, "line_total": 4500.00},
+        {"line_no": 3, "sku": "SEC-SOC-03", "description": "SOC Playbook & Incident Response Workshop", "qty": 1, "unit_price": 2000.00, "line_total": 2000.00}
+      ]
+    },
+    {
+      "po_number": "PO-2026-0477",
+      "vendor_id": "VEND-104",
+      "project_code": "PRJ-LAB-HW",
+      "cost_center": "CC-ENG-412",
+      "currency": "USD",
+      "subtotal": 8200.00,
+      "tax_rate": 8.0,
+      "tax_amount": 656.00,
+      "total_amount": 8856.00,
+      "tax_mode": "EXCLUSIVE",
+      "status": "OPEN",
+      "notes": "Hardware validation bench test rigs",
+      "created_at": "2026-11-12",
+      "lines": [
+        {"line_no": 1, "sku": "HW-OSC-200", "description": "Rackmount Test Oscilloscope Rig", "qty": 2, "unit_price": 3200.00, "line_total": 6400.00},
+        {"line_no": 2, "sku": "HW-PRB-10", "description": "Precision Calibration Probe Kit", "qty": 6, "unit_price": 300.00, "line_total": 1800.00}
+      ]
+    },
+    {
+      "po_number": "PO-2026-0395",
+      "vendor_id": "VEND-105",
+      "project_code": "PRJ-HQ-FITOUT",
+      "cost_center": "CC-FAC-301",
+      "currency": "USD",
+      "subtotal": 15000.00,
+      "tax_rate": 8.0,
+      "tax_amount": 1200.00,
+      "total_amount": 16200.00,
+      "tax_mode": "EXCLUSIVE",
+      "status": "OPEN",
+      "notes": "HQ Server Room thermal and acoustic retrofit",
+      "created_at": "2026-10-20",
+      "lines": [
+        {"line_no": 1, "sku": "FAC-HVAC-01", "description": "Server Room HVAC Retrofitting & Ductwork", "qty": 1, "unit_price": 10500.00, "line_total": 10500.00},
+        {"line_no": 2, "sku": "FAC-ACOU-02", "description": "Cleanroom Acoustic Baffle Installation", "qty": 1, "unit_price": 4500.00, "line_total": 4500.00}
+      ]
+    }
+  ],
+  "settled_invoices": [
+    {
+      "invoice_number": "INV-NF-8801",
+      "vendor_id": "VEND-102",
+      "po_number": "PO-2026-0389",
+      "invoice_date": "2026-10-18",
+      "subtotal": 14000.00,
+      "tax_amount": 0.00,
+      "total_amount": 14000.00,
+      "status": "PAID",
+      "sha256": "seed-settled-inv-nf-8801",
+      "notes": "Milestone 1 freight payment settled via ACH"
+    }
+  ]
+}
